@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import "tailwindcss";
+* {
+  font-family: "Inter", sans-serif;
+}
+
+.background {
+  background-image: linear-gradient(
+    to bottom,
+    white,
+    #ecfeff 20%,
+    #ecfeff 90%,
+    white
+  );
+}
